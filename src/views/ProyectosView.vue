@@ -93,22 +93,25 @@ import { ref, computed } from 'vue';
 const proyectos = ref([
   { 
     id: 1, 
-    titulo: 'App de Clima', 
-    tech: 'HTML, CSS, JavaScript, OpenWeather API',
-    descripcion: 'Aplicación del clima en tiempo real usando OpenWeather API con búsqueda por ciudad.',
+    titulo: 'App de Clima M8 (Final)', 
+    tech: 'Vue 3, Vuex, Bootstrap, OpenWeather API',
+    descripcion: 'SPA en Vue 3 que consume datos meteorológicos en tiempo real, maneja estado con Vuex y presenta estadísticas semanales junto con alertas automáticas.',
     icono: '🌤️',
     color: 'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)',
-    github: 'https://github.com/sergioespinosae-ux/ClimaAppM7',
-    netlify: 'https://app.netlify.com/projects/appclimam7/overview',
-    demo: 'https://appclimam7.netlify.app/#/'
+    github: 'https://github.com/sergioespinosae-ux/AppClimaM8',
+    netlify: 'https://app.netlify.com/projects/appclimam8/overview',
+    demo: 'https://appclimam8.netlify.app/#/'
   },
   { 
     id: 2, 
-    titulo: 'E-commerce con Vue', 
-    tech: 'Vue, Pinia',
-    descripcion: 'Tienda online con carrito de compras, gestión de estado con Pinia y diseño responsivo.',
-    icono: '🛒',
-    color: 'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)'
+    titulo: 'App de Clima M7', 
+    tech: 'HTML, CSS, JavaScript, OpenWeather API',
+    descripcion: 'Aplicación del clima en tiempo real usando OpenWeather API con búsqueda por ciudad.',
+    icono: '🌤️',
+    color:  'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)',
+    github: 'https://github.com/sergioespinosae-ux/ClimaAppM7',
+    netlify: 'https://app.netlify.com/projects/appclimam7/overview',
+    demo: 'https://appclimam7.netlify.app/#/'  
   },
   { 
     id: 3, 
